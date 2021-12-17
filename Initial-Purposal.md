@@ -1,11 +1,11 @@
 # Initial Purposeful
-- Project Period -> 21 days (Initial/Beta release) (before 2078/07/16)
+- Project Period (web) -> 30 days (Initial/Beta release) (before 2022/01/18)
 
-- Theme 'A common place for IOE students'
+- Theme ( starting with ) : 'A common place for IOE students'
 - Goal : "To represent Professional life of individuals"
 
 - Back_end : python, golang [microservices]
-- Front_end : web_app (html, css, js, bootstrap and as_required)
+- Front_end : web_app (html, css, js, bootstrap, reactjs and as_required)
 - **android_app?**
 
 ### Functions to be implemented:
